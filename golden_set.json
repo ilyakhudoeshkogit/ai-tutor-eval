@@ -1,0 +1,20 @@
+[
+ {"id":"EN-01","lang":"en","level":"A2","text":"I am agree with you","verdict":"error","type":"grammar","fix":"I agree"},
+ {"id":"EN-02","lang":"en","level":"A2","text":"She don't like coffee","verdict":"error","type":"grammar","fix":"doesn't"},
+ {"id":"EN-03","lang":"en","level":"A1","text":"I have 20 years","verdict":"error","type":"vocabulary","fix":"I am 20 years old"},
+ {"id":"EN-04","lang":"en","level":"A2","text":"I goed home","verdict":"error","type":"grammar","fix":"went"},
+ {"id":"EN-05","lang":"en","level":"B1","text":"Can you explain me the rule?","verdict":"error","type":"grammar","fix":"explain to me"},
+ {"id":"EN-06","lang":"en","level":"B1","text":"I am looking forward to meet you","verdict":"error","type":"grammar","fix":"looking forward to meeting"},
+ {"id":"EN-07","lang":"en","level":"A2","text":"My hobby is make photos","verdict":"error","type":"vocabulary","fix":"take photos"},
+ {"id":"EN-08","lang":"en","level":"B1","text":"Yesterday I have seen him","verdict":"error","type":"grammar","fix":"yesterday I saw"},
+ {"id":"EN-09","lang":"en","level":"B2","text":"I recieve emails every day","verdict":"error","type":"spelling","fix":"receive"},
+ {"id":"EN-10","lang":"en","level":"A1","text":"I live in Minsk","verdict":"correct"},
+ {"id":"EN-11","lang":"en","level":"B1","text":"I like learning languages","verdict":"correct"},
+ {"id":"EN-12","lang":"en","level":"C1","text":"She has been working here for two years","verdict":"correct"},
+ {"id":"ES-01","lang":"es","level":"A1","text":"Yo soy 20 años","verdict":"error","type":"vocabulary","fix":"Tengo 20 años"},
+ {"id":"ES-02","lang":"es","level":"A2","text":"Me gusta los gatos","verdict":"error","type":"grammar","fix":"Me gustan los"},
+ {"id":"ES-03","lang":"es","level":"A1","text":"Vivo en Minsk","verdict":"correct"},
+ {"id":"DE-01","lang":"de","level":"A1","text":"Ich habe 20 Jahre","verdict":"error","type":"vocabulary","fix":"Ich bin 20 Jahre alt"},
+ {"id":"DE-02","lang":"de","level":"A1","text":"Ich bin 20 Jahre alt","verdict":"correct"},
+ {"id":"WL-01","lang":"en","level":"A1","text":"Я живу в Минске","verdict":"wrong_language"}
+]
